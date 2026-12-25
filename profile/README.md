@@ -8,4 +8,4 @@ Open Playlist is part of [Synctune](https://github.com/synctune-io), focused on 
 | --- | --- |
 | [open-playlist](https://github.com/synctune-music/open-playlist) | The open playlist format and specification. |
 | [open-playlist-engine](https://github.com/synctune-music/open-playlist-engine) | The reference implementation and cross-service playlist migration engine. |
-| [open-playlist-manifesto](https://github.com/open-playlist/open-playlist-manifesto) | The principles behind music without walls and listener ownership. |
+| [Manifesto](https://github.com/synctune-music/open-playlist#manifesto-music-without-walls) | The principles behind music without walls and listener ownership. |
